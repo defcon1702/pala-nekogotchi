@@ -1,4 +1,4 @@
-# Nekomochi 🐱
+# Nekogotchi 🐱
 
 A tiny, fully **offline** Tamagotchi-style virtual cat for the **Pala Note** — a
 palm-sized ESP32-S3 voice-note device with a 200×200 e-paper display. Feed it, play

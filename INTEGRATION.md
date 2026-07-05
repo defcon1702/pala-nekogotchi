@@ -1,4 +1,4 @@
-# Integrating Nekomochi into the Pala Note firmware
+# Integrating Nekogotchi into the Pala Note firmware
 
 These are the edits to make in **your own copy** of the Pala Note firmware. This repo
 ships the new files and the change instructions only — it does not include any of the
@@ -29,7 +29,7 @@ cat_sprites/*.h      ->  src/app/cat_sprites/
 Append before the closing `#endif`:
 
 ```c
-/* ── Nekomochi (virtual pet) ─────────────────────────────────────────────── */
+/* ── Nekogotchi (virtual pet) ─────────────────────────────────────────────── */
 #define PET_FILE               "/pet.dat"
 #define PET_START_HUNGER       85
 #define PET_START_HAPPY        85
