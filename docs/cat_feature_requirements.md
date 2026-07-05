@@ -1,4 +1,4 @@
-# Anforderungs- & Strukturdokument — „Catamochi" (Tamagotchi-Katze)
+# Anforderungs- & Strukturdokument — „Nekomochi" (Tamagotchi-Katze)
 
 Ein kleines, komplett **offline** laufendes Gimmick für das Pala-Note-Gerät: eine
 virtuelle Katze, die man füttert, mit ihr spielt und sie streichelt. Sie „lebt"
